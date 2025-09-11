@@ -1,0 +1,14 @@
+name: list
+method: POST
+url: $HOST/cart/list
+body:
+  content: |-
+    {
+      "channel": "official"
+    }
+  content_type: application/json
+headers:
+- name: content-type
+  value: application/json
+- name: member-id
+  value: '13262916389'

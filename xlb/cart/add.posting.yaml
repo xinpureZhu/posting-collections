@@ -1,0 +1,18 @@
+name: add
+method: POST
+url: $HOST/cart/add
+body:
+  content: |-
+    {
+      "channel": "official",
+      "quantity": 1,
+      "selected": true,
+      "sku_id": 324324323,
+      "category_id": 12
+    }
+  content_type: application/json
+headers:
+- name: member-id
+  value: $MEMBER_ID
+- name: content-type
+  value: application/json

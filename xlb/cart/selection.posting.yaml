@@ -1,0 +1,19 @@
+name: selection
+method: POST
+url: $HOST/cart/selection
+body:
+  content: |-
+    {
+      "channel": "official",
+      "selected": false,
+      "sku_ids": [
+        32432432,
+        333
+      ]
+    }
+  content_type: application/json
+headers:
+- name: member-id
+  value: $MEMBER_ID
+- name: content-type
+  value: application/json
